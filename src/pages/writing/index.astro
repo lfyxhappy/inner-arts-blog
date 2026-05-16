@@ -1,0 +1,46 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import { posts } from "../../data/site";
+---
+
+<Layout
+  title="Writing"
+  description="Inner Arts 的文章索引页，收纳设计、开发与长期主义写作。"
+  path={Astro.url.pathname}
+>
+  <section>
+    <p class="mb-4 text-xs uppercase tracking-[0.34em] text-zinc-500">
+      Writing archive
+    </p>
+    <h1 class="mb-10 font-[var(--font-display)] text-4xl leading-tight text-white md:text-5xl">
+      把阶段性的理解写下来，留给未来的自己回看。
+    </h1>
+    <div class="space-y-10">
+      {
+        posts.map((post) => (
+          <article class="group border-b border-white/6 pb-10 last:border-b-0 last:pb-0">
+            <a href={`/writing/${post.slug}/`} class="block">
+              <div class="mb-3 flex flex-col gap-2 md:flex-row md:items-baseline md:gap-8">
+                <time class="shrink-0 font-mono text-sm text-zinc-500/80">
+                  {post.date}
+                </time>
+                <h2 class="text-2xl text-zinc-200 transition-colors duration-300 group-hover:text-white">
+                  {post.title}
+                </h2>
+              </div>
+              <div class="md:pl-[6.4rem]">
+                <p class="mb-3 max-w-3xl text-[15px] leading-8 text-zinc-400/75 transition-colors duration-300 group-hover:text-zinc-300">
+                  {post.excerpt}
+                </p>
+                <div class="flex items-center gap-4 text-xs font-mono text-zinc-500 transition-colors duration-300 group-hover:text-zinc-300">
+                  <span>{post.readTime}</span>
+                  <span>{post.category}</span>
+                </div>
+              </div>
+            </a>
+          </article>
+        ))
+      }
+    </div>
+  </section>
+</Layout>

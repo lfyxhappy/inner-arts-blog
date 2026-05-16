@@ -1,0 +1,44 @@
+---
+import Layout from "../../layouts/Layout.astro";
+---
+
+<Layout
+  title="About"
+  description="关于 Inner Arts 这座个人博客的写作方向与内容边界。"
+  path={Astro.url.pathname}
+>
+  <section class="mx-auto max-w-3xl">
+    <p class="mb-4 text-xs uppercase tracking-[0.34em] text-zinc-500">
+      About this blog
+    </p>
+    <h1 class="mb-8 font-[var(--font-display)] text-4xl leading-tight text-white md:text-5xl">
+      一块把作品、文章与知识索引收拢在一起的安静空间。
+    </h1>
+    <div class="space-y-6 text-[15px] leading-8 text-zinc-300">
+      <p>
+        我希望这个站点既有作品集的辨识度，也有知识库的组织能力。它不会只展示“完成品”，也会保留写作过程、思考线索和长期主题，让内容之间能彼此回看、彼此生长。
+      </p>
+      <p>
+        相比热闹、堆叠和密集更新，我更偏爱一种克制的表达方式。页面不必解释一切，但每个结构都应该有意义：首页负责定气质，写作页负责沉淀观点，项目页负责讲述过程，关于页负责交代这个空间为何存在。
+      </p>
+      <p>
+        如果你以后想把它继续扩成真正的个人知识库站点，这一版结构也已经留了空间。我们可以在现有风格上继续接入 Markdown、标签、专题页和内容归档，而不需要推翻重做。
+      </p>
+    </div>
+
+    <div class="mt-10 rounded-[1.8rem] border border-white/6 bg-white/[0.03] p-6 md:p-8">
+      <p class="mb-3 text-xs uppercase tracking-[0.3em] text-zinc-500">
+        Contact
+      </p>
+      <p class="mb-5 text-[15px] leading-8 text-zinc-400">
+        如果你想把这里进一步做成真正可写、可发、可长期维护的静态博客，我们下一步可以继续接文章内容源、项目数据或 Cloudflare Pages 发布配置。
+      </p>
+      <a
+        href="mailto:hello@example.com"
+        class="inline-flex items-center gap-2 rounded-full bg-white px-5 py-3 text-sm font-semibold text-zinc-950 transition-transform duration-300 hover:-translate-y-0.5"
+      >
+        hello@example.com
+      </a>
+    </div>
+  </section>
+</Layout>
