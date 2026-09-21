@@ -55,3 +55,7 @@ dist/
 - 替换占位内容为真实项目与文章
 - 绑定自定义域名
 - 增加 RSS、标签、专题索引
+
+## 相关文章
+
+- [Inner Arts：一次深色个人博客的早期实验](https://blog.liangfeng.net.cn/posts/inner-arts-blog/)
